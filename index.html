@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shkodra Rent Bike | Rent a Bike & Luggage Storage in Shkodër</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Explore Shkodër with ease. Rent a bike or store your luggage safely while you enjoy the city. Top-rated bike rental and luggage storage in Albania.">
+    <meta name="keywords" content="bike rental shkoder, rent bike in shkoder, luggage storage shkoder, bike rental albania, rent bicycles shkoder">
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Supabase CDN (Optional hook) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- EmailJS CDN -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fas fa-bicycle"></i></span>
+                <span class="logo-text">Shkodra <strong>Rent Bike</strong></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#booking" class="nav-link">Book Now</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-toggle" aria-label="Toggle Menu" id="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text text-center-mobile">
+                <div class="trust-badge">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <span>Tourist-Friendly Top Rated</span>
+                </div>
+                <h1>Explore Shkodër <br>with Ease</h1>
+                <p>Rent a bike or store your luggage safely while enjoying the city.</p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn btn-primary btn-large cta-book" data-tab="bike">Book a Bike</a>
+                    <a href="#booking" class="btn btn-outline btn-large cta-book" data-tab="luggage">Store Your Luggage</a>
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=Bulevardi+Skenderbeu+Shkoder" target="_blank" class="btn btn-outline-white btn-large">
+                        <i class="fas fa-map-marked-alt"></i> Get Directions
+                    </a>
+                </div>
+                <div class="info-tag mt-4">
+                    <span class="badge-open"><i class="fas fa-door-open"></i> Open Daily</span>
+                    <span>Bulevardi Skënderbeu, Shkodër 4001</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding bg-light" id="services">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Our Services</h2>
+                <p>Designed to make your trip comfortable and worry-free.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Bike Rental Card -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('https://images.unsplash.com/photo-1485965120184-e220f721d03e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-icon"><i class="fas fa-bicycle"></i></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Bike Rental</h3>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check-circle"></i> Comfortable city bikes</li>
+                            <li><i class="fas fa-check-circle"></i> Hourly and daily rental options</li>
+                            <li><i class="fas fa-check-circle"></i> Great for tourists and local exploration</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-primary w-100 mt-3 cta-book" data-tab="bike">Rent a Bike</a>
+                    </div>
+                </div>
+
+                <!-- Luggage Storage Card -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('https://images.unsplash.com/photo-1551280857-2b9bbe5260fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-icon"><i class="fas fa-suitcase-rolling"></i></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Luggage Storage</h3>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check-circle"></i> Safe monitored storage</li>
+                            <li><i class="fas fa-check-circle"></i> Flexible short-term luggage holding</li>
+                            <li><i class="fas fa-check-circle"></i> Ideal before check-in or after check-out</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline w-100 mt-3 cta-book" data-tab="luggage">Store Luggage</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Forms Section -->
+    <section class="booking-section section-padding" id="booking">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-left">
+                    <h2>Ready to book?</h2>
+                    <p>Select your service, fill out the details securely, and we'll confirm instantly via WhatsApp.</p>
+                    
+                    <div class="booking-tabs">
+                        <button class="tab-btn active" data-target="form-bike">
+                            <i class="fas fa-bicycle"></i> Bike Rental
+                        </button>
+                        <button class="tab-btn" data-target="form-luggage">
+                            <i class="fas fa-suitcase-rolling"></i> Luggage Storage
+                        </button>
+                    </div>
+                    <div class="contact-snippets mt-4">
+                        <div class="snippet"><i class="fas fa-shield-alt"></i> Safe & Secure Database</div>
+                        <div class="snippet"><i class="fas fa-envelope-open-text"></i> Instant Email Confirmation</div>
+                    </div>
+                </div>
+
+                <div class="booking-right">
+                    
+                    <!-- Alert Message Container -->
+                    <div id="form-alert" class="form-alert hidden"></div>
+
+                    <!-- Bike Rental Form -->
+                    <form id="form-bike" class="booking-form active" data-type="Bike Rental">
+                        <h3>Book a Bike</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bike-fname">First Name <span class="required">*</span></label>
+                                <input type="text" id="bike-fname" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="bike-lname">Last Name <span class="required">*</span></label>
+                                <input type="text" id="bike-lname" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bike-email">Email <span class="required">*</span></label>
+                                <input type="email" id="bike-email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="bike-phone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="bike-phone" required placeholder="+355684452700">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bike-qty">Number of bikes <span class="required">*</span></label>
+                                <input type="number" id="bike-qty" min="1" value="1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="bike-date">Select date <span class="required">*</span></label>
+                                <input type="date" id="bike-date" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bike-time">Select time <span class="required">*</span></label>
+                                <input type="time" id="bike-time" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Upload ID (Required) <span class="required">*</span></label>
+                                <div class="file-upload">
+                                    <input type="file" id="bike-id" accept="image/*,.pdf" required>
+                                    <label for="bike-id" class="file-label" id="bike-id-label"><i class="fas fa-upload"></i> Choose File</label>
+                                </div>
+                                <div class="file-preview" id="bike-preview"></div>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-large mt-3" id="btn-submit-bike">
+                            <span>Book Now</span> <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+
+                    <!-- Luggage Storage Form -->
+                    <form id="form-luggage" class="booking-form" data-type="Luggage Storage">
+                        <h3>Store Your Luggage</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="lug-fname">First Name <span class="required">*</span></label>
+                                <input type="text" id="lug-fname" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lug-lname">Last Name <span class="required">*</span></label>
+                                <input type="text" id="lug-lname" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="lug-email">Email <span class="required">*</span></label>
+                                <input type="email" id="lug-email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lug-phone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="lug-phone" required placeholder="+355684452700">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="lug-qty">Number of luggages <span class="required">*</span></label>
+                                <input type="number" id="lug-qty" min="1" value="1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lug-date">Select date <span class="required">*</span></label>
+                                <input type="date" id="lug-date" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="lug-time">Select time <span class="required">*</span></label>
+                                <input type="time" id="lug-time" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Upload ID (Required) <span class="required">*</span></label>
+                                <div class="file-upload">
+                                    <input type="file" id="lug-id" accept="image/*,.pdf" required>
+                                    <label for="lug-id" class="file-label" id="lug-id-label"><i class="fas fa-upload"></i> Choose File</label>
+                                </div>
+                                <div class="file-preview" id="lug-preview"></div>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-large mt-3" style="background-color: var(--black); color: white;" id="btn-submit-luggage">
+                            <span>Store Now</span> <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Reviews -->
+    <section class="testimonials section-padding bg-light" id="testimonials">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>What Travelers Say</h2>
+                <div class="stars mb-2" style="font-size:1.5rem; color:var(--primary);">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>Highly recommended by tourists worldwide.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">"Super easy to rent a bike, they recommended great paths around the lake. The bikes are excellent quality. Highly trusted!"</p>
+                    <div class="reviewer"><strong>Mark T.</strong> - Backpacker</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">"Left our luggage here securely before checking into our Airbnb. Camera monitored and very friendly staff."</p>
+                    <div class="reviewer"><strong>Sarah W.</strong> - Tourist</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">"Best rental price in Shkodër. Also extremely responsive on WhatsApp. The whole process was smooth."</p>
+                    <div class="reviewer"><strong>David L.</strong> - Traveler</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Gallery</h2>
+                <p>A peek into our quality bikes and secure facility.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item tilt">
+                    <img src="images/bike-1.jpg" alt="Black Stevens City Bike with Luggage Rack">
+                </div>
+                <div class="gallery-item tilt">
+                    <img src="images/bike-2.jpg" alt="Black Mountain Bike with Suspension">
+                </div>
+                <div class="gallery-item tilt">
+                    <img src="images/bike-3.jpg" alt="Neon Orange B'Twin MTB">
+                </div>
+                <div class="gallery-item tilt">
+                    <img src="images/bike-4.jpg" alt="Orange Shimano Scott Mountain Bike">
+                </div>
+                <div class="gallery-item tilt">
+                    <img src="images/bike-5.jpg" alt="Shkodra Rent Bike Folding Bicycle">
+                </div>
+                <div class="gallery-item tilt">
+                    <img src="images/bike-6.jpg" alt="Black Koga Step-through City Bike">
+                </div>
+                <div class="gallery-item tilt wide">
+                    <img src="images/bike-7.jpg" alt="Black Kreidler Men's City Bike">
+                </div>
+                <div class="gallery-item tilt">
+                    <img src="images/bike-8.jpg" alt="White Kettler City Bike with Rear Basket">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="gallery section-padding bg-light" id="experience">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>The Experience</h2>
+                <div class="stars mb-2" style="font-size:1.5rem; color:var(--primary);">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <p>Join hundreds of happy travelers exploring Shkodër together.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item tilt wide">
+                    <img src="images/experience-1.jpg" alt="Large group of tourists gathering with bikes">
+                </div>
+                <div class="gallery-item tilt">
+                    <img src="images/experience-2.jpg" alt="Family renting bicycles together">
+                </div>
+                <div class="gallery-item tilt">
+                    <img src="images/experience-3.jpg" alt="Group of friends renting bikes outside the shop">
+                </div>
+                <div class="gallery-item tilt">
+                    <img src="images/experience-4.jpg" alt="Happy couple with rented bikes ready to explore">
+                </div>
+                <div class="gallery-item tilt wide">
+                    <img src="images/experience-5.jpg" alt="Tourists riding bicycles near Golden Palace Shkoder">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding bg-black text-white" id="contact">
+        <div class="container container-contact">
+            <div class="contact-info">
+                <h2>Contact & Location</h2>
+                <p class="text-gray mb-2">Located in the heart of Shkodër, we are your go-to spot for exploring the city on two wheels or safely storing your luggage while you enjoy your trip.</p>
+                <p class="text-white mb-4" style="font-weight: 500; font-style: italic; font-size: 1.1rem;">“Explore freely. Travel light. Ride anywhere.”</p>
+                
+                <div class="contact-details">
+                    <a href="tel:+355684452700" class="contact-link glow-hover">
+                        <div class="contact-icon-box"><i class="fas fa-phone-alt yellow"></i></div>
+                        <div>
+                            <span>Call Us</span><br>
+                            <strong>+355 68 445 2700</strong>
+                        </div>
+                    </a>
+                    
+                    <a href="https://wa.me/355684452700" target="_blank" class="contact-link glow-hover">
+                        <div class="contact-icon-box"><i class="fab fa-whatsapp" style="color: #25D366;"></i></div>
+                        <div>
+                            <span>WhatsApp</span><br>
+                            <strong>Message Us Instantly</strong>
+                        </div>
+                    </a>
+
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=Bulevardi+Skenderbeu+Shkoder" target="_blank" class="contact-link glow-hover">
+                        <div class="contact-icon-box"><i class="fas fa-map-marker-alt yellow"></i></div>
+                        <div>
+                            <span>Get Directions</span><br>
+                            <strong>Bulevardi Skënderbeu, Shkodër 4001, Albania</strong>
+                        </div>
+                    </a>
+                </div>
+
+                <a href="https://www.instagram.com/shkodrarentbikes/" target="_blank" class="instagram-btn mt-4 shadow-soft">
+                    <i class="fab fa-instagram"></i> Follow @shkodrarentbikes
+                </a>
+            </div>
+            
+            <div class="contact-map border-radius shadow-soft">
+                <iframe src="https://maps.google.com/maps?q=Bulevardi+Skenderbeu,Shkoder,Albania&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <a href="#" class="logo footer-logo mb-3 d-inline-block">
+                <i class="fas fa-bicycle yellow"></i> Shkodra <strong>Rent Bike</strong>
+            </a>
+            <p class="text-gray mb-3">Your reliable partner for exploring Shkodër on two wheels and storing your luggage securely.</p>
+            <div class="social-links mb-4">
+                <a href="https://www.instagram.com/shkodrarentbikes/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/355675861030" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <hr class="footer-divider border-dark">
+            <p class="copyright text-gray-dark">© <span id="year"></span> Shkodra Rent Bike. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Actions -->
+    <a href="https://wa.me/355675861030" target="_blank" class="floating-btn whatsapp bounce" aria-label="WhatsApp Us">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Output Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
